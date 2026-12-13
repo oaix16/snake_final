@@ -1,0 +1,15 @@
+{
+  "algorithm": "DQN",
+  "seed": 2026,
+  "episodes": 4000,
+  "global_steps": 790495,
+  "seconds": 4128.940506778001,
+  "lr": 0.001,
+  "gamma": 0.99,
+  "batch_size": 64,
+  "capacity": 100000,
+  "model": "results/dqn_snake.pt",
+  "log": "results/dqn_training_log.csv",
+  "torch_version": "2.15.0+rocm10.0",
+  "numpy_version": "2.5.4"
+}

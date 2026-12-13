@@ -1,0 +1,23 @@
+{
+  "random": {
+    "mean_score": 1.0,
+    "std_score": 4.605661864718383,
+    "max_score": 30,
+    "min_score": 0,
+    "mean_length": 3.08
+  },
+  "heuristic": {
+    "mean_score": 310.1,
+    "std_score": 169.2675546302511,
+    "max_score": 730,
+    "min_score": 0,
+    "mean_length": 25.33
+  },
+  "dqn": {
+    "mean_score": 357.8,
+    "std_score": 168.02224479953463,
+    "max_score": 710,
+    "min_score": 20,
+    "mean_length": 29.4
+  }
+}

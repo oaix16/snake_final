@@ -1,0 +1,393 @@
+{
+  "eval_seeds": [
+    4321,
+    4322,
+    4323
+  ],
+  "games_per_pair": 100,
+  "policies": [
+    "dqn_base",
+    "ppo_om"
+  ],
+  "models": {
+    "dqn_base": {
+      "games": 300,
+      "wins": 66,
+      "losses": 218,
+      "draws": 16,
+      "win_rate": 0.22,
+      "win_rate_ci95": [
+        0.17682672204095912,
+        0.2702535987577729
+      ],
+      "decisive_rate": 0.2323943661971831,
+      "deaths": 289,
+      "mean_score": 20.216666666666665,
+      "mean_length": 5.906666666666666,
+      "mean_steps": 102.39666666666666,
+      "mean_kills": 0.02,
+      "death_causes": {
+        "self": 103,
+        "body_hit": 47,
+        "wall": 70,
+        "head_on": 67,
+        "other": 2
+      },
+      "length_buckets": [
+        {
+          "bucket": "3-5",
+          "games": 145,
+          "win_rate": 0.16551724137931034
+        },
+        {
+          "bucket": "6-9",
+          "games": 139,
+          "win_rate": 0.2589928057553957
+        },
+        {
+          "bucket": "10-14",
+          "games": 16,
+          "win_rate": 0.375
+        }
+      ],
+      "length_win_corr": 0.1407891063714338,
+      "length_steps_corr": 0.586910002471423,
+      "seed_stability": {
+        "win_rate": {
+          "values": [
+            0.23,
+            0.26,
+            0.17
+          ],
+          "mean": 0.22,
+          "std": 0.0458257569495584,
+          "ci95": [
+            0.10615332108489066,
+            0.33384667891510933
+          ]
+        },
+        "mean_score": {
+          "values": [
+            20.75,
+            20.7,
+            19.2
+          ],
+          "mean": 20.21666666666667,
+          "std": 0.8808140174482544,
+          "ci95": [
+            18.028426748693523,
+            22.404906584639814
+          ]
+        }
+      }
+    },
+    "ppo_om": {
+      "games": 300,
+      "wins": 218,
+      "losses": 66,
+      "draws": 16,
+      "win_rate": 0.7266666666666667,
+      "win_rate_ci95": [
+        0.6736064082504327,
+        0.7739952368172605
+      ],
+      "decisive_rate": 0.7676056338028169,
+      "deaths": 78,
+      "mean_score": 51.6,
+      "mean_length": 6.846666666666667,
+      "mean_steps": 102.39666666666666,
+      "mean_kills": 0.15666666666666668,
+      "death_causes": {
+        "body_hit": 6,
+        "head_on": 67,
+        "wall": 2,
+        "self": 3
+      },
+      "length_buckets": [
+        {
+          "bucket": "3-5",
+          "games": 118,
+          "win_rate": 0.4322033898305085
+        },
+        {
+          "bucket": "6-9",
+          "games": 131,
+          "win_rate": 0.8854961832061069
+        },
+        {
+          "bucket": "10-14",
+          "games": 46,
+          "win_rate": 1.0
+        },
+        {
+          "bucket": "15-19",
+          "games": 3,
+          "win_rate": 1.0
+        },
+        {
+          "bucket": "20+",
+          "games": 2,
+          "win_rate": 1.0
+        }
+      ],
+      "length_win_corr": 0.5043696688653627,
+      "length_steps_corr": 0.781458503514265,
+      "seed_stability": {
+        "win_rate": {
+          "values": [
+            0.72,
+            0.69,
+            0.77
+          ],
+          "mean": 0.7266666666666666,
+          "std": 0.040414518843273836,
+          "ci95": [
+            0.6262633333333332,
+            0.82707
+          ]
+        },
+        "mean_score": {
+          "values": [
+            52.8,
+            49.9,
+            52.1
+          ],
+          "mean": 51.599999999999994,
+          "std": 1.5132745950421556,
+          "ci95": [
+            47.840514103852314,
+            55.359485896147675
+          ]
+        }
+      }
+    }
+  },
+  "matrix": {
+    "dqn_base": {
+      "ppo_om": {
+        "games": 300,
+        "wins": 66,
+        "draws": 16,
+        "win_rate": 0.22,
+        "draw_rate": 0.05333333333333334
+      }
+    },
+    "ppo_om": {
+      "dqn_base": {
+        "games": 300,
+        "wins": 218,
+        "draws": 16,
+        "win_rate": 0.7266666666666667,
+        "draw_rate": 0.05333333333333334
+      }
+    }
+  },
+  "pairs": [
+    {
+      "a": "dqn_base",
+      "b": "ppo_om",
+      "games": 300,
+      "wins_a": 66,
+      "wins_b": 218,
+      "draws": 16,
+      "win_rate_a": 0.22,
+      "win_rate_b": 0.7266666666666667,
+      "win_rate_a_ci95": [
+        0.17682672204095912,
+        0.2702535987577729
+      ],
+      "win_rate_b_ci95": [
+        0.6736064082504327,
+        0.7739952368172605
+      ]
+    }
+  ],
+  "timing": {
+    "load_seconds": 1.8522752239999996,
+    "eval_seconds": 154.222373477,
+    "games_per_second": 1.9452430489583965
+  },
+  "training_records": {
+    "dqn_base": {
+      "algorithm": "dqn_base",
+      "episodes": 3000,
+      "seconds": 1050.7525183920002,
+      "seed": 2026
+    },
+    "dqn_om": {
+      "algorithm": "dqn_om",
+      "episodes": 3000,
+      "seconds": 962.540266303,
+      "seed": 2026
+    },
+    "ppo_base": {
+      "algorithm": "ppo_base",
+      "updates": 500,
+      "total_steps": 1024000,
+      "seconds": 10078.645334112,
+      "seed": 2026
+    },
+    "ppo_om": {
+      "algorithm": "ppo_om",
+      "updates": 500,
+      "total_steps": 1024000,
+      "seconds": 10965.17481615,
+      "seed": 2026
+    }
+  },
+  "ranking": [
+    {
+      "model": "ppo_om",
+      "games": 300,
+      "wins": 218,
+      "losses": 66,
+      "draws": 16,
+      "win_rate": 0.7266666666666667,
+      "win_rate_ci95": [
+        0.6736064082504327,
+        0.7739952368172605
+      ],
+      "decisive_rate": 0.7676056338028169,
+      "deaths": 78,
+      "mean_score": 51.6,
+      "mean_length": 6.846666666666667,
+      "mean_steps": 102.39666666666666,
+      "mean_kills": 0.15666666666666668,
+      "death_causes": {
+        "body_hit": 6,
+        "head_on": 67,
+        "wall": 2,
+        "self": 3
+      },
+      "length_buckets": [
+        {
+          "bucket": "3-5",
+          "games": 118,
+          "win_rate": 0.4322033898305085
+        },
+        {
+          "bucket": "6-9",
+          "games": 131,
+          "win_rate": 0.8854961832061069
+        },
+        {
+          "bucket": "10-14",
+          "games": 46,
+          "win_rate": 1.0
+        },
+        {
+          "bucket": "15-19",
+          "games": 3,
+          "win_rate": 1.0
+        },
+        {
+          "bucket": "20+",
+          "games": 2,
+          "win_rate": 1.0
+        }
+      ],
+      "length_win_corr": 0.5043696688653627,
+      "length_steps_corr": 0.781458503514265,
+      "seed_stability": {
+        "win_rate": {
+          "values": [
+            0.72,
+            0.69,
+            0.77
+          ],
+          "mean": 0.7266666666666666,
+          "std": 0.040414518843273836,
+          "ci95": [
+            0.6262633333333332,
+            0.82707
+          ]
+        },
+        "mean_score": {
+          "values": [
+            52.8,
+            49.9,
+            52.1
+          ],
+          "mean": 51.599999999999994,
+          "std": 1.5132745950421556,
+          "ci95": [
+            47.840514103852314,
+            55.359485896147675
+          ]
+        }
+      }
+    },
+    {
+      "model": "dqn_base",
+      "games": 300,
+      "wins": 66,
+      "losses": 218,
+      "draws": 16,
+      "win_rate": 0.22,
+      "win_rate_ci95": [
+        0.17682672204095912,
+        0.2702535987577729
+      ],
+      "decisive_rate": 0.2323943661971831,
+      "deaths": 289,
+      "mean_score": 20.216666666666665,
+      "mean_length": 5.906666666666666,
+      "mean_steps": 102.39666666666666,
+      "mean_kills": 0.02,
+      "death_causes": {
+        "self": 103,
+        "body_hit": 47,
+        "wall": 70,
+        "head_on": 67,
+        "other": 2
+      },
+      "length_buckets": [
+        {
+          "bucket": "3-5",
+          "games": 145,
+          "win_rate": 0.16551724137931034
+        },
+        {
+          "bucket": "6-9",
+          "games": 139,
+          "win_rate": 0.2589928057553957
+        },
+        {
+          "bucket": "10-14",
+          "games": 16,
+          "win_rate": 0.375
+        }
+      ],
+      "length_win_corr": 0.1407891063714338,
+      "length_steps_corr": 0.586910002471423,
+      "seed_stability": {
+        "win_rate": {
+          "values": [
+            0.23,
+            0.26,
+            0.17
+          ],
+          "mean": 0.22,
+          "std": 0.0458257569495584,
+          "ci95": [
+            0.10615332108489066,
+            0.33384667891510933
+          ]
+        },
+        "mean_score": {
+          "values": [
+            20.75,
+            20.7,
+            19.2
+          ],
+          "mean": 20.21666666666667,
+          "std": 0.8808140174482544,
+          "ci95": [
+            18.028426748693523,
+            22.404906584639814
+          ]
+        }
+      }
+    }
+  ]
+}

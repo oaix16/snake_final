@@ -1,0 +1,22 @@
+{
+  "algorithm": "dqn_om",
+  "state_dim": 94,
+  "action_dim": 3,
+  "joint_action_dim": 9,
+  "hidden": 192,
+  "opponent_hidden": 64,
+  "batch_size": 64,
+  "gamma": 0.99,
+  "learning_rate": 0.0005,
+  "seed": 2026,
+  "episodes": 3000,
+  "max_env_steps": 1024000,
+  "resume": "/mnt/d/workspace/final/snake32_annotated_project/snake_final/dual_snakes/results/dqn_om_latest.pt",
+  "prior_steps": 950230,
+  "alpha": 0.5,
+  "beta": 0.5,
+  "created_at": "2026-12-12 18:01:18",
+  "seconds": 962.540266303,
+  "global_step": 1024000,
+  "best_eval_total": 155.25
+}
