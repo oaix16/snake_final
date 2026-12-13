@@ -14,7 +14,6 @@ DQN、PPO、DQN-Base、DQN-OM、PPO-Base、PPO-OM，并在 1,024,000 环境步�
 | 项目 | 内容 |
 |---|---|
 | GitHub 仓库 | `https://github.com/oaix16/snake_final` |
-| 最终 commit | `<commit-id>`（提交前运行 `git rev-parse HEAD` 替换） |
 | 成员 | 刘一笑（学号：2026001408）、陈洺琪（学号：2026001405） |
 | 分工 | 刘一笑：DQN算法理论分析与实现；陈洺琪：PPO算法理论分析与实现 |
 | 课程 | 数据科学中的计算机技能 |
